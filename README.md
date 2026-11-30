@@ -46,3 +46,9 @@ python Day_2C_SLA_Breach_Lab/src/train_sla_model.py
 ```
 
 Run each command from the integrated package root. Training dependencies are consolidated below; individual lab requirements files are retained.
+
+## Predicting new records
+
+The integrated app includes a **Predict New Data** tab. Participants can select customer churn, network congestion, or SLA breach, download a CSV input template, upload new records, run the corresponding saved model, review risk scores/actions, and export the scored results as CSV or Excel. The uploaded records must contain the required model input columns shown in the tab. For network congestion, the template includes engineered lag and rolling-average features required by the trained model.
+
+The saved models and sample data are synthetic training assets. Do not use these models for live MTN operational or customer decisions without proper data governance, validation, monitoring, and approval.
